@@ -11,19 +11,23 @@ Site institucional estático para apresentar serviços de desenvolvimento web, d
 
 ```text
 index.html                 Página institucional e formulário
+portfolio.html             Portfólio de sites criados (banner-template de case)
 privacidade.html           Informações de privacidade
 termos.html                 Condições de uso do site
 css/style.css              Estilos institucionais
+css/portfolio.css          Banner-template de case do portfólio
 css/demo.css               Base compartilhada e layouts próprios dos três segmentos
 js/config.js               Marca, WhatsApp, Web3Forms, preços e tracking opcional
 js/main.js                 Navegação, planos, formulário e consentimento
 img/favicon.svg            Símbolo GALC-Sites
 img/og-image-v25.png        Imagem oficial de compartilhamento 1200 × 630
 img/galc-symbol-v25-96.png  Símbolo otimizado para cabeçalho e rodapé
+img/portfolio/             Telas iniciais dos cases do portfólio (versionadas)
 demos/                    Demonstrações de barbearia, restaurante e consultório
 _headers                   Headers do Cloudflare Pages
 robots.txt                 Regras de rastreamento
 sitemap.xml                Apenas URLs indexáveis de produção
+llms.txt                   Resumo do site para assistentes de IA
 ```
 
 ## Alterar contato e configurações

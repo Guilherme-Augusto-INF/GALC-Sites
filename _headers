@@ -21,3 +21,9 @@
 
 /img/og-image-v25.png
   Cache-Control: public, max-age=31536000, immutable
+
+/img/portfolio/cardoso-home-desktop-v1.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/portfolio/cardoso-home-mobile-v1.jpg
+  Cache-Control: public, max-age=31536000, immutable

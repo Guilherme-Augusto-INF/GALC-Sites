@@ -1,0 +1,27 @@
+# GALC-Sites
+
+> A GALC Sites cria sites institucionais, landing pages e lojas virtuais para pequenos negócios de todo o estado de São Paulo, com atendimento online. Escopo combinado por escrito e revisão antes de publicar.
+
+## Páginas
+
+- [Página inicial](https://galcsites.pages.dev/): serviços, planos, modelos conceituais, processo de trabalho, dúvidas frequentes e formulário de orçamento.
+- [Portfólio](https://galcsites.pages.dev/portfolio.html): sites reais criados pela GALC Sites, com prévia da tela inicial e link para cada site publicado.
+- [Política de privacidade](https://galcsites.pages.dev/privacidade): como os dados do formulário de orçamento são tratados.
+- [Termos de uso](https://galcsites.pages.dev/termos): condições de uso do site.
+
+## Serviços
+
+- Sites institucionais para pequenos negócios
+- Landing pages
+- Lojas virtuais em plataforma existente
+- Manutenção de sites
+
+Os planos são apresentados na página inicial com valores sob consulta, e o orçamento final é definido em proposta, antes do início do projeto. Domínio, hospedagem paga e serviços de terceiros são cobrados separadamente quando necessários.
+
+## Portfólio
+
+- [Cardoso Estética Automotiva](https://esteticacardoso.pages.dev/): estética automotiva na Vila Jussara, em Carapicuíba-SP. Site multipágina com SEO local e orçamento direto no WhatsApp.
+
+## Contato
+
+O contato é pelo formulário de orçamento ou pelo WhatsApp, acessíveis na página inicial: https://galcsites.pages.dev/#contato
