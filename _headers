@@ -33,3 +33,9 @@
 
 /img/portfolio/juh-cardoso-home-mobile-v1.jpg
   Cache-Control: public, max-age=31536000, immutable
+
+/img/portfolio/mih-aparecida-home-desktop-v1.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/portfolio/mih-aparecida-home-mobile-v1.jpg
+  Cache-Control: public, max-age=31536000, immutable
